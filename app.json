@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "IN4203 KT De 01",
+    "slug": "in4203-kt-de01",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
